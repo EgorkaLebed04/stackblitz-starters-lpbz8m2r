@@ -1,5 +1,5 @@
-let name = '';
-let balance = 4000;
+let name = 'vova';
+let balance = 400;
 
 if (name === 'admin') {
   console.log('Администратор');
@@ -10,5 +10,7 @@ if (name === 'admin') {
     console.log('Вип-клиент');
   } else if (balance >= 1000) {
     console.log('Постоянный покупатель');
+  } else {
+    console.log(`Баланс - ${balance}`);
   }
 }

@@ -1,6 +1,6 @@
 let bonusBalance = 500;
 let buySumm = 3000;
-let buyCost = 2;
+let buyCost = -2;
 
 let normalPercent = 10;
 let highPercent = 20;
